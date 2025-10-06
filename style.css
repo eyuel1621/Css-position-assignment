@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  height: 100vh;
+  position: relative;
+  font-family: Arial, sans-serif;
+}
+
+div {
+  position: absolute;
+  padding: 10px;
+  background-color: lightblue;
+  border: 1px solid #000;
+}
+
+/* Corner Positions */
+.top-left {
+  top: 0;
+  left: 0;
+}
+
+.top-right {
+  top: 0;
+  right: 0;
+}
+
+.bottom-left {
+  bottom: 0;
+  left: 0;
+}
+
+.bottom-right {
+  bottom: 0;
+  right: 0;
+}
+
+/* Center - Bonus */
+.center {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
